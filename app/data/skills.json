@@ -19,7 +19,18 @@
         { "name": "Git & GitHub", "level": 90 },
         { "name": "Azure", "level": 70 },
         { "name": "Vercel", "level": 70 },
-        { "name": "JIRA", "level": 75 }
+        { "name": "JIRA", "level": 75 },
+        { "name": "Cursor", "level": 85 },
+        { "name": "Growthbook", "level": 75 },
+        { "name": "GA4", "level": 65 }
+      ]
+    },
+    {
+      "name": "Desenvolvimento Back End",
+      "skills":[
+        {"name": "Node", "level": 50},
+        {"name": "Express", "level": 60},
+        {"name": "MongoDB", "level": 60}
       ]
     }
   ]

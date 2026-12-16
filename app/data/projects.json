@@ -26,6 +26,24 @@
       "tags": ["TypeScript", "VSCode API"],
       "code": "https://github.com/felipegp996/json-2-toon",
       "live": "https://open-vsx.org/extension/porcelli-dev/json-2-toon"
+    },
+    {
+      "id":4,
+      "title": "Breakfast Menu",
+      "description": "Projeto pessoal onde vários conceitos são aplicados, consiste em um menu de café da manhã onde usuários fazem pedidos e os admins recebem esses pedidos",
+      "image": "/breakfast-menu.png",
+      "tags": ["Next.js", "TypeScript", "Tailwind", "React", "Node", "MongoDB"],
+      "code": "https://github.com/felipegp996/breakfast-menu-ui",
+      "live": "https://breakfast-menu-ui.vercel.app/"
+    },
+    {
+      "id":5,
+      "title": "LetterBoxd Clone",
+      "description": "Minha primeira experiência com desenvolvimento backend, criei um clone do letterboxd pare review de filmes utilizando uma api pública de filmes, atores e séries.",
+      "image": "/breakfast-menu.png",
+      "tags": ["Next.js", "TypeScript", "Vue", "Node", "MongoDB", "Prisma"],
+      "code": "https://github.com/felipegp996/letterboxd-ui-vue",
+      "live": "https://letterboxd-ui-vue.vercel.app/"
     }
   ]
 }
